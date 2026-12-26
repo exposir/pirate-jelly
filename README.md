@@ -1,5 +1,7 @@
 # Pirate Jelly — Material Studies
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 An interactive WebGPU/WGSL diorama: a translucent jelly ocean block with a tropical island, Skull Rock, a camp with buried treasure and an anchored pirate ship. Everything is procedural — no models, textures, fonts or libraries.
 
 | Page | What it is |
